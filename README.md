@@ -6,6 +6,8 @@ lifts and the sheet becomes the page.
 
 **Live:** <https://jimmerioles.github.io/screen-print/>
 
+![Screen Print preview](./preview.webp)
+
 ## Run
 
 ```bash
